@@ -112,7 +112,7 @@ dependencies {
         add("implementation", "io.netty:netty-handler:4.2.18.Final") {
             because("CVE-2026-50010 hostname verification bypass")
         }
-        add("implementation", "io.netty:netty-codec-http:4.2.18.Final") {
+        add("implementation", "io.netty:netty-codec-http:4.2.22.Final") {
             because("CVE-2026-50020 control char bypass")
         }
         add("implementation", "io.netty:netty-codec-http2:4.2.18.Final") {
