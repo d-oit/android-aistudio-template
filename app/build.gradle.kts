@@ -130,7 +130,7 @@ dependencies {
         add("implementation", "io.netty:netty-transport:4.2.18.Final") {
             because("transitive pin for netty consistency")
         }
-        add("implementation", "io.netty:netty-codec:4.2.18.Final") {
+        add("implementation", "io.netty:netty-codec:4.2.22.Final") {
             because("transitive pin for netty consistency")
         }
         add("implementation", "io.netty:netty-resolver:4.2.18.Final") {
