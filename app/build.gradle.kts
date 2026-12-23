@@ -121,7 +121,7 @@ dependencies {
         add("implementation", "io.netty:netty-handler-proxy:4.2.18.Final") {
             because("CVE-2026-33870 header injection")
         }
-        add("implementation", "io.netty:netty-common:4.2.18.Final") {
+        add("implementation", "io.netty:netty-common:4.2.22.Final") {
             because("transitive pin for netty consistency")
         }
         add("implementation", "io.netty:netty-buffer:4.2.18.Final") {
